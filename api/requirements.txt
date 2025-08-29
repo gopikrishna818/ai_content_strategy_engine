@@ -1,0 +1,15 @@
+fastapi==0.95.2
+uvicorn[standard]==0.22.0
+motor==3.1.1
+pydantic==1.10.11
+python-dotenv==1.0.0
+httpx==0.24.1
+passlib[bcrypt]==1.7.5
+pyjwt==2.8.0
+openai==1.37.0
+pytrends==4.9.2
+celery==5.4.0
+redis==5.0.7
+APScheduler==3.10.4
+structlog==24.1.0
+python-multipart==0.0.6
